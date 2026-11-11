@@ -1,0 +1,11 @@
+{
+  "name": "confirmation-portal-browser",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "browser-check": "node lab/browser-smoke.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.56.1"
+  }
+}
