@@ -15,6 +15,7 @@ from .importers.profiles import ImportProfiles
 from .matching.subsets import SubsetMatcher
 from .reporting.confirmation import Confirmations
 from .reporting.delivery import JournalDelivery
+from .reporting.filing import PortalFilings
 from .reporting.trace import Trace
 
 
@@ -36,6 +37,7 @@ class Workbench:
         self.subsets = SubsetMatcher(self.db, self.ledger)
         self.confirmations = Confirmations(self.db, self.ledger, self.aging)
         self.delivery = JournalDelivery(self.db)
+        self.filings = PortalFilings(self.db, self.statements)
         self.trace = Trace(self.db, self.ledger)
 
     def close(self):
@@ -102,6 +104,7 @@ class Workbench:
             ("subset", self.subsets, ["search", "propose"]),
             ("confirmation", self.confirmations, ["submit", "get", "reconcile", "decide", "close"]),
             ("delivery", self.delivery, ["register", "status", "lease", "release", "prepare", "get", "resume", "acknowledge", "verify_checkpoint", "envelope", "verify_envelope"]),
+            ("filing", self.filings, ["prepare", "confirm", "run", "resume", "query", "get"]),
         ]:
             for method in methods:
                 actions[prefix + "." + method] = getattr(component, method)

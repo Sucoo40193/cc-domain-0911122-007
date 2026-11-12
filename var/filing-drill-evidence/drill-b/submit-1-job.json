@@ -1,0 +1,39 @@
+{
+ "mode": "submit",
+ "url": "http://127.0.0.1:37005",
+ "application": {
+  "cutoff": "2026-10-31",
+  "party": "customer-b",
+  "request_id": "cf-559dde358fa33081ac6d1ac51ebf",
+  "rows": [
+   {
+    "amount": "200.00",
+    "currency": "CNY",
+    "difference": false,
+    "key": "b-inv-1",
+    "reason": ""
+   },
+   {
+    "amount": "5.00",
+    "currency": "CNY",
+    "difference": false,
+    "key": "b-inv-3",
+    "reason": ""
+   },
+   {
+    "amount": "45.50",
+    "currency": "USD",
+    "difference": false,
+    "key": "b-inv-2",
+    "reason": ""
+   }
+  ],
+  "source_digest": "559dde358fa33081ac6d1ac51ebf4f4f0fcf47a67f1eca1db32dbc61343b6a56"
+ },
+ "expected_totals": {
+  "CNY": "205.00",
+  "USD": "45.50"
+ },
+ "expected_digest": "97d17729f390f789d5cf571eacb05b0f3f557d96ccf42e0a9c788c5cc8a4720a",
+ "evidence_dir": "var/filing-drill-evidence/drill-b"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "step": "lookup",
+    "at": "2026-11-12T05:25:59.209Z",
+    "exists": true,
+    "receipt": "receipt-dad326da3f",
+    "digest": "97d17729f390f789d5cf571eacb05b0f3f557d96ccf42e0a9c788c5cc8a4720a",
+    "payload": {
+      "cutoff": "2026-10-31",
+      "party": "customer-b",
+      "request_id": "cf-559dde358fa33081ac6d1ac51ebf",
+      "rows": [
+        {
+          "amount": "200.00",
+          "currency": "CNY",
+          "difference": false,
+          "key": "b-inv-1",
+          "reason": ""
+        },
+        {
+          "amount": "5.00",
+          "currency": "CNY",
+          "difference": false,
+          "key": "b-inv-3",
+          "reason": ""
+        },
+        {
+          "amount": "45.50",
+          "currency": "USD",
+          "difference": false,
+          "key": "b-inv-2",
+          "reason": ""
+        }
+      ],
+      "source_digest": "559dde358fa33081ac6d1ac51ebf4f4f0fcf47a67f1eca1db32dbc61343b6a56"
+    }
+  },
+  {
+    "step": "screenshot",
+    "at": "2026-11-12T05:25:59.269Z",
+    "name": "lookup-result",
+    "file": "var/filing-drill-evidence/drill-b/01-lookup-result.png"
+  }
+]

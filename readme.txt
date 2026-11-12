@@ -22,3 +22,7 @@ python3 -m compileall -q receivables
 ## 本地来源
 
 lab/ 提供独立的合作方协议或合成文档发生器，不连接生产服务。协议、样本含义和操作见 docs/来源协议.md。运行 python3 -m lab.demo 可查看来源行为，python3 -m lab.check 依次执行测试、语法检查、业务演示和来源演示。HTTP 服务默认绑定回环地址，测试使用自动分配端口并在结束时清理。
+
+## 函证门户填报
+
+冻结对账结果经真实浏览器逐行填报到本地客户函证门户，提交结果不明时经门户查询页核实原申请号，回执关联回冻结数据。动作入口为 filing.prepare / confirm / run / resume / query / get，演练见 python3 -m lab.filing_drill，说明见 docs/函证填报.md。

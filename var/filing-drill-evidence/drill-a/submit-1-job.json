@@ -1,0 +1,57 @@
+{
+ "mode": "submit",
+ "url": "http://127.0.0.1:37005",
+ "application": {
+  "cutoff": "2026-10-31",
+  "party": "customer-a",
+  "request_id": "cf-5b494434d8bf93c9e14dae245e80",
+  "rows": [
+   {
+    "amount": "120.50",
+    "currency": "CNY",
+    "difference": false,
+    "key": "a-inv-1",
+    "reason": ""
+   },
+   {
+    "amount": "60.00",
+    "currency": "CNY",
+    "difference": true,
+    "key": "a-inv-4",
+    "reason": "客户对扣款存在异议"
+   },
+   {
+    "amount": "10.25",
+    "currency": "CNY",
+    "difference": false,
+    "key": "a-inv-5",
+    "reason": ""
+   },
+   {
+    "amount": "1500",
+    "currency": "JPY",
+    "difference": false,
+    "key": "a-inv-3",
+    "reason": ""
+   },
+   {
+    "amount": "80.25",
+    "currency": "USD",
+    "difference": false,
+    "key": "a-inv-2",
+    "reason": ""
+   }
+  ],
+  "source_digest": "5b494434d8bf93c9e14dae245e80f280a400f9f50731ae27d6e37e29cfe1f66b"
+ },
+ "expected_totals": {
+  "CNY": "190.75",
+  "JPY": "1500",
+  "USD": "80.25"
+ },
+ "expected_digest": "08c73ed5a2b01bd397448c939dba3e902c150c917a6b13a0940ce8fb8a90e8e1",
+ "evidence_dir": "var/filing-drill-evidence/drill-a",
+ "faults": {
+  "expire_sessions_before_submit": true
+ }
+}
